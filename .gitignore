@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-cvm/
+.space-build/
+.space-build-cvm/
+.bun-cache/
+.harness/
+audits/
+*.db
+*.db-journal
+android/.gradle/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+.DS_Store
