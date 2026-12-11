@@ -1,0 +1,8 @@
+{
+  "description": "A learning app for a 5-year-old girl to learn English ABCD and Bengali alphabet, and a 2.5-year-old boy who cannot speak yet to learn to speak with pictures, sounds and simple words.",
+  "entry": "client/dist/index.html",
+  "name": "Kids Learning App",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "kids-learning-app"
+}
