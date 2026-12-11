@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KidsLearning" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#0E9594</item>
+        <item name="colorPrimaryDark">#0B6E6D</item>
+        <item name="colorAccent">#7C5CBF</item>
+    </style>
+</resources>
